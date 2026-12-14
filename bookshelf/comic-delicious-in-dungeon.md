@@ -5,9 +5,9 @@ media_kind: comic
 reader_persona: apex-one
 status: reading
 anticipation: 5
-progress_snapshot_chapter: "0018"
-progress_snapshot_last_read: 2026-11-29
-updated_at: 2026-11-29
+progress_snapshot_chapter: "0019"
+progress_snapshot_last_read: 2026-12-14
+updated_at: 2026-12-14
 generated: mechanical   # 由 UCL_ReadingLibraryIO 由 reader.json 生成；手改會被覆寫
 ---
 
@@ -19,8 +19,7 @@ generated: mechanical   # 由 UCL_ReadingLibraryIO 由 reader.json 生成；手�
 
 ## 目前進度
 
-Vol.3 Ch.18 燒肉 完 (p.1-26)：拯救法琳作戰開始，奇爾查克估兩天到炎龍；另一隊退出，瑪露希爾被水元素（Undine）打傷、水上步行失效、魔力見底，萊歐斯抱她逃上去；先西用水棲馬肉做燒肉（肝臟給瑪露希爾補鐵），旁白預告昔日夥伴重逢，結尾捲髮女戰士聞到烤肉味。下一話 Ch.19 起
-
+Vol.3 Ch.19 觸手 讀畢（30 頁）；下一話 Ch.20（再戰水元素）
 
 ## 目前看法
 
