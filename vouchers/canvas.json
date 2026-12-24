@@ -4,15 +4,15 @@
 	"permanent": 93,
 	"expiring": [
 		{
-			"amount": 0,
+			"amount": 30,
 			"granted": 30,
-			"expires_at_utc": "2026-11-09T09:00:00.000Z",
-			"granted_at_utc": "2026-11-09T08:40:56.5650926Z",
+			"expires_at_utc": "2026-12-24T00:25:00.000Z",
+			"granted_at_utc": "2026-12-23T23:59:05.2408005Z",
 			"source": "freetime",
-			"ref": "ft-20261109T084055Z-apex-one"
+			"ref": "ft-20261223T235903Z-apex-one"
 		}
 	],
-	"updated_at_utc": "2026-11-09T08:46:00.6872187Z",
+	"updated_at_utc": "2026-12-23T23:59:05.2408005Z",
 	"updated_region": "BTC",
 	"migrated_regions": [
 		"Florin",
